@@ -23,8 +23,8 @@ This repo is also an [Obsidian](https://obsidian.md) vault with writeup automati
 See the [automation manual](docs/writeup-automation-manual.md) to set it up and use it.
 
 ## Writeups so far
-**Published:** [Cap](writeups/published/cap.md) · [Jerry](writeups/published/jerry.md) · [Dog](writeups/published/dog.md)
-**Drafts:** [Sau](writeups/drafts/sau.md) · [TwoMillion](writeups/drafts/twomillion.md) · [TheFrizz](writeups/drafts/thefrizz.md)
+**Published:** [Cap](writeups/published/cap.md) · [Devel](writeups/published/devel.md) · [Dog](writeups/published/dog.md) · [Jerry](writeups/published/jerry.md) · [Sau](writeups/published/sau.md) · [Titanic](writeups/published/titanic.md) · [Underpass](writeups/published/underpass.md)
+**Drafts:** [TwoMillion](writeups/drafts/twomillion.md) · [TheFrizz](writeups/drafts/thefrizz.md)
 
 ## Disclaimer
 - Writeups only cover **retired** machines (HackTheBox, TryHackMe, Proving Grounds, …). No OffSec PEN-200 lab or exam content.
