@@ -1,0 +1,74 @@
+---
+import Base from '../layouts/Base.astro';
+import { getCollection } from 'astro:content';
+
+const base = import.meta.env.BASE_URL;
+const order = { easy: 0, medium: 1, hard: 2, insane: 3 } as Record<string, number>;
+
+const writeups = (await getCollection('writeups')).sort((a, b) => {
+  const da = a.data.date?.getTime() ?? 0;
+  const db = b.data.date?.getTime() ?? 0;
+  if (db !== da) return db - da;
+  const oa = order[(a.data.difficulty ?? '').toLowerCase()] ?? 9;
+  const ob = order[(b.data.difficulty ?? '').toLowerCase()] ?? 9;
+  if (oa !== ob) return oa - ob;
+  return a.data.title.localeCompare(b.data.title);
+});
+
+const link = (id: string) => `${base}writeups/${id}/`;
+---
+
+<Base>
+  <section class="hero">
+    <h1><span class="accent">RainyRoot</span></h1>
+    <p class="tagline">OSCP writeups &amp; offensive security notes.</p>
+    <p class="muted intro">
+      Machine writeups from my road to OSCP. Only retired boxes, with credentials and flags redacted.
+      Cheatsheets, methodology and my Kali setup live in the
+      <a href="https://github.com/RainyRoot/offsec-vault">GitHub repo</a>.
+    </p>
+  </section>
+
+  <section class="list">
+    <h2 class="section-title">Writeups <span class="count">{writeups.length}</span></h2>
+    <ul class="cards">
+      {writeups.map((w) => (
+        <li class="card">
+          <a href={link(w.id)} class="card-link">
+            <div class="card-head">
+              <h3>{w.data.title}</h3>
+              <span class="badges">
+                {w.data.platform && <span class="badge accent">{w.data.platform}</span>}
+                {w.data.os && <span class="badge">{w.data.os}</span>}
+                {w.data.difficulty && (
+                  <span class={`badge ${w.data.difficulty.toLowerCase()}`}>{w.data.difficulty}</span>
+                )}
+              </span>
+            </div>
+            {w.data.summary && <p class="summary">{w.data.summary}</p>}
+          </a>
+        </li>
+      ))}
+    </ul>
+  </section>
+
+  <style>
+    .hero { padding: 8px 0 36px; border-bottom: 1px solid var(--border); margin-bottom: 36px; }
+    .hero h1 { font-size: 2.6rem; margin: 0 0 6px; letter-spacing: -0.02em; }
+    .hero h1 .accent { color: var(--accent); }
+    .tagline { font-size: 1.15rem; margin: 0 0 14px; color: #cfd4db; }
+    .intro { font-size: 0.95rem; max-width: 60ch; }
+
+    .section-title { font-size: 1.05rem; text-transform: uppercase; letter-spacing: 0.08em; color: var(--muted); display: flex; align-items: center; gap: 10px; }
+    .section-title .count { font-family: var(--mono); font-size: 0.8rem; background: var(--surface-2); border: 1px solid var(--border); border-radius: 999px; padding: 1px 9px; color: var(--muted); }
+
+    .cards { list-style: none; padding: 0; margin: 18px 0 0; display: grid; gap: 14px; }
+    .card { border: 1px solid var(--border); border-radius: 10px; background: var(--surface); transition: border-color 0.15s, transform 0.15s, background 0.15s; }
+    .card:hover { border-color: var(--accent); transform: translateY(-2px); background: var(--surface-2); }
+    .card-link { display: block; padding: 16px 18px; color: inherit; }
+    .card-link:hover { text-decoration: none; }
+    .card-head { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 8px; }
+    .card-head h3 { margin: 0; font-size: 1.15rem; color: var(--text); }
+    .summary { margin: 8px 0 0; color: var(--muted); font-size: 0.92rem; }
+  </style>
+</Base>
