@@ -1,0 +1,37 @@
+# --- Obsidian: keep plugins/settings, ignore per-device state ---
+.obsidian/workspace.json
+.obsidian/workspace-mobile.json
+.obsidian/workspaces.json
+.obsidian/cache
+.trash/
+
+# --- Secrets: never commit ---
+*.ovpn
+*.pem
+*.key
+*.kdbx
+id_rsa*
+id_ed25519*
+*.env
+.env*
+private/
+creds.txt
+credentials.txt
+*_history
+.zsh_history
+.bash_history
+
+# --- Loot / large files from boxes ---
+loot/
+*.pcap
+*.pcapng
+*.zip
+*.7z
+*.iso
+*.ova
+*.vmdk
+
+# --- OS junk ---
+.DS_Store
+Thumbs.db
+desktop.ini
