@@ -2,21 +2,31 @@
 
 My personal offensive security knowledge base: notes, cheatsheets, methodology and writeups from my road to **OSCP**, plus the setup I use to build my Kali box.
 
-> Writeups: [rainyroot.dev](https://rainyroot.dev) *(coming soon)*
+> Writeups site: [rainyroot.dev](https://rainyroot.dev) *(coming soon)*
 
 ## Structure
 
 | Folder | Contents |
 |---|---|
-| [`methodology/`](methodology/) | My step-by-step approach: recon → foothold → privesc |
-| [`cheatsheets/`](cheatsheets/) | Quick-reference commands: enumeration, Linux/Windows privesc, Active Directory, web |
-| [`writeups/`](writeups/) | Machine writeups: `drafts/` (raw) and `published/` (final, mirrored on rainyroot.dev) |
-| [`kali-setup/`](kali-setup/) | Automated Kali setup (Ansible playbook, dotfiles, KDE Plasma config) |
+| [`learning/`](learning/) | [Roadmap](learning/roadmap.md), [fundamentals](learning/fundamentals.md), [misc notes](learning/misc-notes.md) |
+| [`methodology/`](methodology/) | Step-by-step approach + per-service notes ([`services/`](methodology/services/)) |
+| [`cheatsheets/`](cheatsheets/) | Quick-reference commands (enumeration, privesc, AD, web) |
+| [`writeups/`](writeups/) | `published/` (done, retired boxes) and `drafts/` (in progress) |
+| [`tools/`](tools/) | Tool reference |
+| [`kali-setup/`](kali-setup/) | Automated Kali setup (Ansible playbook, dotfiles, KDE Plasma) — WIP |
+| [`templates/`](templates/) | Obsidian QuickAdd writeup templates |
+| [`docs/`](docs/) | [Writeup automation manual](docs/writeup-automation-manual.md) |
 | [`assets/`](assets/) | Images and screenshots |
 
-This repo is also an [Obsidian](https://obsidian.md) vault: clone it and open the folder in Obsidian.
+## Obsidian vault
+This repo is also an [Obsidian](https://obsidian.md) vault with writeup automation (QuickAdd + Tasks).
+See the [automation manual](docs/writeup-automation-manual.md) to set it up and use it.
+
+## Writeups so far
+**Published:** [Cap](writeups/published/cap.md) · [Jerry](writeups/published/jerry.md) · [Dog](writeups/published/dog.md)
+**Drafts:** [Sau](writeups/drafts/sau.md) · [TwoMillion](writeups/drafts/twomillion.md) · [TheFrizz](writeups/drafts/thefrizz.md)
 
 ## Disclaimer
-
 - Writeups only cover **retired** machines (HackTheBox, TryHackMe, Proving Grounds, …). No OffSec PEN-200 lab or exam content.
+- Credentials and flags in writeups are redacted.
 - Everything here is for **educational purposes** and authorized testing only.
