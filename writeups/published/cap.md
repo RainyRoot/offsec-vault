@@ -1,4 +1,12 @@
-# Cap (HackTheBox · Linux · Easy)
+---
+title: Cap
+platform: HackTheBox
+os: Linux
+difficulty: Easy
+status: published
+tags: [htb, linux, web, idor, privesc]
+summary: An IDOR exposes another user's packet capture containing FTP/SSH credentials; root comes from a Python setuid capability.
+---
 
 > Retired machine. Credentials and flags redacted — solve it yourself.
 

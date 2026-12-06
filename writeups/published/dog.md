@@ -1,4 +1,12 @@
-# Dog (HackTheBox · Linux · Easy)
+---
+title: Dog
+platform: HackTheBox
+os: Linux
+difficulty: Easy
+status: published
+tags: [htb, linux, git, backdrop-cms, sudo]
+summary: An exposed .git directory leaks a Backdrop CMS password; the admin panel plus a sudo-allowed bee command leads to root.
+---
 
 > Retired machine. Credentials and flags redacted — solve it yourself.
 

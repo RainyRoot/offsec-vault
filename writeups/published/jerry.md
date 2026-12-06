@@ -1,4 +1,12 @@
-# Jerry (HackTheBox · Windows · Easy)
+---
+title: Jerry
+platform: HackTheBox
+os: Windows
+difficulty: Easy
+status: published
+tags: [htb, windows, tomcat, default-creds, war]
+summary: Apache Tomcat Manager with default credentials allows a malicious WAR upload, giving a shell as NT AUTHORITY\SYSTEM.
+---
 
 > Retired machine. Credentials and flags redacted — solve it yourself.
 
