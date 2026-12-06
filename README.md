@@ -2,7 +2,7 @@
 
 My personal offensive security knowledge base: notes, cheatsheets, methodology and writeups from my road to **OSCP**, plus the setup I use to build my Kali box.
 
-> Writeups site: [rainyroot.dev](https://rainyroot.dev) *(coming soon)*
+> Writeups site: **[rainyroot.com](https://rainyroot.com)**
 
 ## Structure
 
