@@ -1,6 +1,6 @@
 #writeup-thefrizz
 
-# TheFrizz (HackTheBox · Windows / AD) — DRAFT
+# TheFrizz (HackTheBox · Windows / AD) - DRAFT
 
 > Raw notes. Only the initial nmap so far. This is an Active Directory box (`frizz.htb`, host `FRIZZDC`).
 

@@ -1,8 +1,8 @@
-# Pentester Roadmap (3–6 Months)
+# Pentester Roadmap (3-6 Months)
 
 > My structured path toward OSCP. Focus: hands-on practice, structured learning, real-world application.
 
-## Month 1–2 — Core Skills
+## Month 1-2 - Core Skills
 
 ### Linux & command line
 - Daily driver: Kali / Parrot
@@ -25,7 +25,7 @@
 - Attacks: Pass-the-Hash, Kerberoasting
 - Practice: TryHackMe "Windows PrivEsc", "AD Basics"
 
-## Month 3–4 — Exploitation & Privesc
+## Month 3-4 - Exploitation & Privesc
 - Web: OWASP Top 10 (XSS, SQLi, IDOR, SSRF) on PortSwigger Academy
 - Exploits: `searchsploit`, Metasploit, Burp Suite
 - Buffer overflow basics in C
@@ -33,13 +33,13 @@
 - Privesc Windows: WinPEAS, JuicyPotato, PrintNightmare
 - Reversing intro: GDB, radare2, x64dbg, IDA Free
 
-## Month 5–6 — Advanced & Specialization
+## Month 5-6 - Advanced & Specialization
 - AD attacks: BloodHound + Neo4j, NetExec/CrackMapExec, Responder, Mimikatz
 - Practice: TryHackMe "Attacktive Directory", HTB AD boxes
 - Red teaming & evasion: AV/EDR bypass, obfuscation, custom payloads
 - Build your own vulnerable lab
 
-## Bonus — Apply it
+## Bonus - Apply it
 - Bug bounty: HackerOne, Bugcrowd
 - CTFs: CTFtime, HTB CTFs
 - Certs: eJPT → **OSCP**

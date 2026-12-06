@@ -1,4 +1,4 @@
-# 01 — Web App Enumeration
+# 01 - Web App Enumeration
 
 When a web service is open.
 

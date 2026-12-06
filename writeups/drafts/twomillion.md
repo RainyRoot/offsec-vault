@@ -1,6 +1,6 @@
 #writeup-twomillion
 
-# TwoMillion (HackTheBox · Linux) — DRAFT
+# TwoMillion (HackTheBox · Linux) - DRAFT
 
 > Raw notes, early enumeration.
 
@@ -12,7 +12,7 @@
 ```bash
 echo "10.10.11.221 2million.htb" | sudo tee -a /etc/hosts
 ```
-- Found `/invite` — needs an invite code generated in JavaScript; mentions a `makeInviteCode` function.
+- Found `/invite` - needs an invite code generated in JavaScript; mentions a `makeInviteCode` function.
 
 ## Invite code path
 ```bash

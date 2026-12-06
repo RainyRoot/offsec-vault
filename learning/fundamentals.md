@@ -14,46 +14,46 @@ Resources: linuxjourney.com · OverTheWire Bandit · linuxcommand.org
 
 ## 2. Networking & protocols
 Knowing protocols helps identify services and attack vectors.
-- **HTTP/HTTPS** — GET/POST, headers, TLS
-- **FTP (21)** — anonymous login
-- **SSH (22)** — weak passwords
-- **SMB (139/445)** — misconfigurations
-- **DNS** — zone transfers
-- **SMTP** — open relay
+- **HTTP/HTTPS** - GET/POST, headers, TLS
+- **FTP (21)** - anonymous login
+- **SSH (22)** - weak passwords
+- **SMB (139/445)** - misconfigurations
+- **DNS** - zone transfers
+- **SMTP** - open relay
 
 Resources: Wireshark labs · MDN HTTP docs
 
 ## 3. Enumeration & recon
 Enumeration reveals what you can exploit.
-- `nmap` — ports, services, versions
-- `gobuster` / `dirbuster` — directories & files
-- `smbclient` / `ldapsearch` — shares & directory
-- `nikto` — web vulns
+- `nmap` - ports, services, versions
+- `gobuster` / `dirbuster` - directories & files
+- `smbclient` / `ldapsearch` - shares & directory
+- `nikto` - web vulns
 
 Resources: HackTricks (book.hacktricks.xyz) · Nmap book
 
 ## 4. Web app vulnerabilities
 Most boxes have a web component.
-- **SQLi** — unsanitized DB queries
-- **XSS** — inject scripts into pages
-- **LFI/RFI** — load unauthorized files
-- **CSRF** — forged authenticated actions
+- **SQLi** - unsanitized DB queries
+- **XSS** - inject scripts into pages
+- **LFI/RFI** - load unauthorized files
+- **CSRF** - forged authenticated actions
 
 Resources: OWASP WSTG · PortSwigger Web Security Academy · THM OWASP Top 10
 
 ## 5. Exploitation tools
-- **Metasploit** — exploit framework
-- **searchsploit / Exploit-DB** — public exploits by version
-- **John / Hashcat** — password cracking
-- **Impacket** — attacking Windows services
+- **Metasploit** - exploit framework
+- **searchsploit / Exploit-DB** - public exploits by version
+- **John / Hashcat** - password cracking
+- **Impacket** - attacking Windows services
 
 Resources: Metasploit Unleashed · exploit-db.com · HTB Starting Point
 
 ## 6. Scripting (Python, Bash, PowerShell)
 Automate repetitive tasks and handle data.
-- **Bash** — Linux automation, files, network
-- **Python** — custom scripts, parsing, exploits
-- **PowerShell** — deep Windows interaction
+- **Bash** - Linux automation, files, network
+- **Python** - custom scripts, parsing, exploits
+- **PowerShell** - deep Windows interaction
 
 Resources: Automate the Boring Stuff · learnshell.org · MS PowerShell docs
 

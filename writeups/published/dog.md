@@ -8,7 +8,7 @@ tags: [htb, linux, git, backdrop-cms, sudo]
 summary: An exposed .git directory leaks a Backdrop CMS password; the admin panel plus a sudo-allowed bee command leads to root.
 ---
 
-> Retired machine. Credentials and flags redacted — solve it yourself.
+> Retired machine. Credentials and flags redacted - solve it yourself.
 
 ## Summary
 Exposed `.git/` leaks a Backdrop CMS DB password and a support email. Those log into the admin panel. A `sudo`-allowed `bee` command on the box gives root.

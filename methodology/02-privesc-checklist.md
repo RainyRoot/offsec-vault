@@ -1,9 +1,9 @@
-# 02 — Privilege Escalation Checklist
+# 02 - Privilege Escalation Checklist
 
 After getting a foothold.
 
 ## Linux
-- [ ] `sudo -l` — what can I run as root?
+- [ ] `sudo -l` - what can I run as root?
 - [ ] SUID binaries: `find / -perm -4000 -type f 2>/dev/null` → check against [GTFOBins](https://gtfobins.github.io)
 - [ ] Cron jobs: `cat /etc/crontab`, `ls -la /etc/cron.*`
 - [ ] Writable files run by root (scripts, web app code running as root)
@@ -12,7 +12,7 @@ After getting a foothold.
 - [ ] Automated: LinPEAS, pspy (watch processes)
 
 ## Windows
-- [ ] `whoami /priv` — token privileges (SeImpersonate → Potato attacks)
+- [ ] `whoami /priv` - token privileges (SeImpersonate → Potato attacks)
 - [ ] Service misconfigurations (weak permissions, unquoted paths)
 - [ ] Registry autoruns / AlwaysInstallElevated
 - [ ] Stored credentials, unattended install files

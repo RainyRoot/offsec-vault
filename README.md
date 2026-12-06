@@ -13,7 +13,7 @@ My personal offensive security knowledge base: notes, cheatsheets, methodology a
 | [`cheatsheets/`](cheatsheets/) | Quick-reference commands (enumeration, privesc, AD, web) |
 | [`writeups/`](writeups/) | `published/` (done, retired boxes) and `drafts/` (in progress) |
 | [`tools/`](tools/) | Tool reference |
-| [`kali-setup/`](kali-setup/) | Automated Kali setup (Ansible playbook, dotfiles, KDE Plasma) — WIP |
+| [`kali-setup/`](kali-setup/) | Automated Kali setup (Ansible playbook, dotfiles, KDE Plasma) - WIP |
 | [`templates/`](templates/) | Obsidian QuickAdd writeup templates |
 | [`docs/`](docs/) | [Writeup automation manual](docs/writeup-automation-manual.md) |
 | [`assets/`](assets/) | Images and screenshots |

@@ -8,7 +8,7 @@ tags: [htb, linux, web, idor, privesc]
 summary: An IDOR exposes another user's packet capture containing FTP/SSH credentials; root comes from a Python setuid capability.
 ---
 
-> Retired machine. Credentials and flags redacted — solve it yourself.
+> Retired machine. Credentials and flags redacted - solve it yourself.
 
 ## Summary
 IDOR exposes another user's packet capture, which leaks FTP/SSH credentials. Root comes from a Python capability (`os.setuid(0)`).
@@ -22,7 +22,7 @@ sudo nmap -sC -sV -oA nmap/cap 10.10.10.245
 22/tcp open  ssh     OpenSSH 7.2p2 Ubuntu
 80/tcp open  http    Gunicorn 19.9.0
 ```
-- FTP banner (vsFTPd 3.0.3) — not exploitable here.
+- FTP banner (vsFTPd 3.0.3) - not exploitable here.
 - Port 80: Gunicorn → Flask app. Page source showed I was already logged in as **Nathan**.
 
 ## Foothold
@@ -38,7 +38,7 @@ ssh nathan@10.10.10.245 # same password → user shell
 
 ## Privilege Escalation
 - Found `app.py` (the web app) running as root.
-- It used `os.setuid(0)` — lets the process set its UID to 0.
+- It used `os.setuid(0)` - lets the process set its UID to 0.
 - Leveraged that capability to spawn a root shell:
 ```python
 os.system('sh')

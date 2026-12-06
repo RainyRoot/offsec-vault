@@ -1,4 +1,4 @@
-# site — rainyroot.com
+# site - rainyroot.com
 
 The public writeups website, built with [Astro](https://astro.build). It reads the published
 writeups from [`../writeups/published`](../writeups/published) and renders them as a static site,
@@ -29,7 +29,7 @@ summary: One-line description shown on the home page.
 ```
 Push to `main` and the site rebuilds and deploys automatically.
 
-## Custom domain (rainyroot.com) — configured
+## Custom domain (rainyroot.com) - configured
 The domain is set up via [`public/CNAME`](public/CNAME) and `astro.config.mjs` (`site: https://rainyroot.com`, `base: /`).
 DNS at Cloudflare points the apex to GitHub Pages:
 - `A` → `185.199.108.153`, `185.199.109.153`, `185.199.110.153`, `185.199.111.153`

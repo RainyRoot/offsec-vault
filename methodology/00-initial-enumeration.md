@@ -1,4 +1,4 @@
-# 00 — Initial Enumeration
+# 00 - Initial Enumeration
 
 The first thing I do on every box.
 

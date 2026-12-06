@@ -1,6 +1,6 @@
 # SMB / microsoft-ds (139/445)
 
-Server Message Block — Windows file sharing. Often vulnerable to anonymous login, SMB relay and NTLM hash abuse.
+Server Message Block - Windows file sharing. Often vulnerable to anonymous login, SMB relay and NTLM hash abuse.
 
 ## Enumerate
 ```bash

@@ -1,6 +1,6 @@
 #writeup-sau
 
-# Sau (HackTheBox · Linux) — DRAFT ⚠️ stuck at foothold
+# Sau (HackTheBox · Linux) - DRAFT ⚠️ stuck at foothold
 
 > Raw notes. Status: got the SSRF + identified Maltrail RCE, stuck on executing the reverse shell.
 
@@ -37,7 +37,7 @@ curl http://10.129.40.171:55555/ssrf
 ```
 - Through the SSRF, port 80 reveals **Maltrail v0.53**.
 
-## Next step — Maltrail RCE (where I'm stuck)
+## Next step - Maltrail RCE (where I'm stuck)
 Maltrail <= v0.54 has unauthenticated OS command injection in the login process.
 
 PoC (Exploit-DB, Maltrail v0.53 unauth RCE) builds a base64 python reverse shell and posts it to `/login` as the `username`:

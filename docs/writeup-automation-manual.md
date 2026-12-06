@@ -1,4 +1,4 @@
-# Writeup Automation — Manual
+# Writeup Automation - Manual
 
 This vault automates box writeups with two Obsidian plugins. This is the "ptsd" system you built with a colleague, documented so it's reusable.
 
@@ -20,7 +20,7 @@ Both are already installed and configured in `.obsidian/plugins/`. Community plu
 
 ## Daily use
 
-### 1. Start a new box — macro "New Writeup"
+### 1. Start a new box - macro "New Writeup"
 Run QuickAdd → **New Writeup** (command palette: `QuickAdd: New Writeup`, or your hotkey). It prompts you for:
 
 | Prompt | Example |
@@ -40,7 +40,7 @@ export TARGET=<BOXNAME>.htb
 export TARGETIP=<IP>
 ```
 
-### 2. Add the web checklist — macro "AddWeb"
+### 2. Add the web checklist - macro "AddWeb"
 With a writeup open, run QuickAdd → **AddWeb**. It inserts a `#### Web` checklist (dirb, ffuf subdomain enum, SQLi/LFI/RFI/upload checks) right after the `### Checklist-Enumeration` heading.
 
 ### 3. Work the tasks
@@ -49,12 +49,12 @@ The template uses the Tasks plugin's emoji format:
 - `🔺 ⏫ 🔼` priority (highest → medium)
 - Statuses (configured in Tasks settings): `[ ]` todo, `[/]` in progress, `[x]` done, `[-]` cancelled, `[!]` **finding**
 
-Mark anything interesting with the `!` (finding) status — it shows up automatically under the **Conspicuous / Findings** query at the top of the writeup. Open items appear under **Open Tasks**, sorted by priority; completed ones drop into **Finished Tasks** at the bottom.
+Mark anything interesting with the `!` (finding) status - it shows up automatically under the **Conspicuous / Findings** query at the top of the writeup. Open items appear under **Open Tasks**, sorted by priority; completed ones drop into **Finished Tasks** at the bottom.
 
 ## Templates
 Reference copies live in [`../templates/`](../templates/):
-- [`New Writeup.md`](../templates/New%20Writeup.md) — the full box template
-- [`Web.md`](../templates/Web.md) — the web enumeration block
+- [`New Writeup.md`](../templates/New%20Writeup.md) - the full box template
+- [`Web.md`](../templates/Web.md) - the web enumeration block
 
 > The macros themselves store these strings in `.obsidian/plugins/quickadd/data.json`. If you edit the template files, update the macro too (QuickAdd settings → New Writeup / AddWeb → edit the format).
 
